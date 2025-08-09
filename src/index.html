@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-gray-100 min-h-screen p-6">
+
+  <div class="max-w-3xl mx-auto bg-white p-6 rounded-2xl shadow-lg">
+    <h1 class="text-2xl font-bold text-center mb-6">📚 Student Management</h1>
+
+    <div class="flex flex-col md:flex-row gap-4 mb-4">
+      <input id="nameInput" type="text" placeholder="Student Name"
+        class="flex-1 p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <input id="gradeInput" type="text" placeholder="Grade (A, B, C...)"
+        class="w-32 p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+      <button onclick="addStudent()" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">
+        Add Student
+      </button>
+    </div>
+
+    <div class="flex gap-4 mb-4">
+      <input id="filterGradeInput" type="text" placeholder="Filter Grade"
+        class="flex-1 p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400">
+      <button onclick="filterStudents()" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">
+        Filter Grade
+      </button>
+      <button onclick="showAllStudents()" class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600">
+        Show All
+      </button>
+    </div>
+
+    <div class="mb-4">
+      <p class="text-lg font-semibold">Total Students: <span id="studentCount">0</span></p>
+    </div>
+
+    <div id="studentList" class="grid md:grid-cols-2 gap-4"></div>
+  </div>
+  
+  <main>
+    <script src="index.js">
+    </script>
+  </main>
+
+</body>
+
+</html>
